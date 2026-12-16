@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u041B\u0430\u0431\u044B\\Laba 10\\laba 10 zad 5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E3925F7-568F-4F91-B6FC-0A04A2A38A04}|laba 10 zad 5\\laba 10 zad 5.vcxproj|D:\\\u041B\u0430\u0431\u044B\\Laba 10\\laba 10 zad 5\\laba 10 zad 5\\laba 10 zad 5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7E3925F7-568F-4F91-B6FC-0A04A2A38A04}|laba 10 zad 5\\laba 10 zad 5.vcxproj|solutionrelative:laba 10 zad 5\\laba 10 zad 5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "laba 10 zad 5.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B\\Laba 10\\laba 10 zad 5\\laba 10 zad 5\\laba 10 zad 5.cpp",
+              "RelativeDocumentMoniker": "laba 10 zad 5\\laba 10 zad 5.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B\\Laba 10\\laba 10 zad 5\\laba 10 zad 5\\laba 10 zad 5.cpp",
+              "RelativeToolTip": "laba 10 zad 5\\laba 10 zad 5.cpp",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAuwI4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-16T19:36:48.076Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
